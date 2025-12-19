@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "275146500614",
+    "project_id": "unimate-bb",
+    "storage_bucket": "unimate-bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275146500614:android:1259ce1f50360405367187",
+        "android_client_info": {
+          "package_name": "com.example.unimate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbfV7V0GbE-dPwQX61sEMjKWYoSuwCazg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275146500614:android:9328368ad868aec4367187",
+        "android_client_info": {
+          "package_name": "com.mht.unimate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbfV7V0GbE-dPwQX61sEMjKWYoSuwCazg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
